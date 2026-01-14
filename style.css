@@ -1,0 +1,67 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #000000;
+    color: #ff8c00;
+    border-bottom: 2px solid #ff0000;
+}
+
+#custom-arch {
+    font-size: 20px;
+    color: #ff8c00;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-right: 0px;
+}
+
+/* WORKSPACES */
+#workspaces {
+    background: transparent;
+    margin: 0 ;
+}
+
+#workspaces button {
+    padding: 0 10px;
+    margin: 0 4px;
+    background-color: transparent;
+    
+    /* INACTIVE: Orange text */
+    color: #ff8c00; 
+    
+    /* Transparent border so it does not jump when hovered */
+    border-top: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+/* ACTIVE: Red Line on TOP */
+#workspaces button.active {
+    color: #ff0000; /* Red Text */
+    background-color: #1a1a1a; /* Subtle background to see it better */
+    border-bottom: 3px solid #510000; /* Line moved to TOP */
+    border-radius: 8px;
+}
+
+/* HOVER: Turn RED */
+/* HOVER: Turn RED */
+#workspaces button:hover {
+    color: #ff0000; /* Red Text */
+    background-color: #1a1a1a; /* Subtle background to see it better */
+    border-bottom: 3px solid #510000; /* Line moved to TOP */
+    border-radius: 8px;
+    
+    /* ADD THESE LINES TO REMOVE THE WHITE GLOW */
+    box-shadow: none;
+    text-shadow: none;
+    background-image: none;
+}
+
+/* MODULES RIGHT */
+#clock { color: #ff0000; font-weight: bold; margin-right: 10px; }
+#battery, #network, #tray { padding: 0 10px; color: #ff8c00; background-color: #111111; margin: 4px 2px; }
+#battery.critical { background-color: #ff0000; color: #000000; }
