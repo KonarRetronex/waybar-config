@@ -1,4 +1,6 @@
-
+@define-color main_color   #ff8c00;
+@define-color accent_color #ff0000;
+@define-color third_color  #00ddff;
 
 * {
     border: none;
@@ -7,6 +9,8 @@
     font-size: 13px;
     min-height: 0;
 }
+
+
 
 window#waybar {
     background-color: rgba(0, 0, 0, 0.1);
@@ -44,8 +48,8 @@ window#waybar {
 /* ACTIVE: Red Line on TOP */
 #workspaces button.active {
     color: #ff0000; /* Red Text */
-    background-color: #1a1a1a; /* Subtle background to see it better */
-    border-bottom: 3px solid #270000; /* Line moved to TOP */
+    background-color: rgba(26, 26, 26, 0.5); /* Subtle background to see it better */
+    /* border-bottom: 3px solid rgba(255, 0, 0, 0.4); Line moved to TOP */
     border-radius: 8px;
 }
 
@@ -101,7 +105,60 @@ tooltip label {
 }
 
 
+/* === MODULES USING VARIABLES === */
+##disk {
+    color: @accent_color;
+    padding: 0 10px;
+}
 
-/* MODULES RIGHT */
-#battery, #network, #tray { padding: 0 10px; color: #ff8c00; background-color: #111111; margin: 4px 2px; }
-#battery.critical { background-color: #ff0000; color: #000000; }
+#memory {
+    color: @third_color;
+    padding: 0 10px;
+}
+
+#temperature {
+    color: @main_color;
+    padding: 0 10px;
+}
+
+#pulseaudio {
+    color: @accent_color;
+    padding: 0 10px;
+}
+
+#pulseaudio.microphone {
+    color: @main_color;
+    padding: 0 10px;
+}
+
+#battery {
+    color: @third_color;
+    padding: 0 10px;
+}
+
+#network {
+    color: @main_color;
+    padding: 0 10px;
+}
+
+#bluetooth {
+    color: @third_color;
+    padding: 0 10px;
+}
+
+#power-profiles-daemon {
+    color: @main_color;
+    padding: 0 10px;
+}
+
+#backlight {
+    color: @accent_color;
+    padding: 0 10px;
+}
+
+
+#tray {   
+    /* CHANGE THIS LINE */
+    margin-right: 10px;  /* Adds 20px of empty space to the right side */
+    
+}
