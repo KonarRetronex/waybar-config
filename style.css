@@ -9,7 +9,7 @@
 }
 
 window#waybar {
-    background-color: rgba(0, 0, 0, 0.4);
+    background-color: rgba(0, 0, 0, 0.1);
     color: #ff8c00;
     border-bottom: 2px solid rgba(255, 0, 0, 0.4);
 }
@@ -45,7 +45,7 @@ window#waybar {
 #workspaces button.active {
     color: #ff0000; /* Red Text */
     background-color: #1a1a1a; /* Subtle background to see it better */
-    border-bottom: 3px solid #510000; /* Line moved to TOP */
+    border-bottom: 3px solid #270000; /* Line moved to TOP */
     border-radius: 8px;
 }
 
@@ -63,7 +63,45 @@ window#waybar {
     background-image: none;
 }
 
+/* --- CENTER MODULES --- */
+#clock { 
+    color: #ff0000; 
+    font-weight: bold; 
+    margin-right: 10px; 
+    
+}
+
+/* IDLE INHIBITOR (The Eye) */
+#idle_inhibitor {
+    color: #ff8c00; /* Dim Gray when OFF */
+    padding-right: 10px;
+    margin-left: 5px;
+   
+    
+}
+
+#idle_inhibitor.activated {
+    color: #ff0000; /* RED when ON (Screen Awake) */
+    
+}
+
+/* CALENDAR TOOLTIP POPUP */
+tooltip {
+    background-color: rgba(0, 0, 0, 0.9);
+    border: 2px solid #ff0000;
+    border-radius: 10px;
+    
+    
+}
+
+tooltip label {
+    color: #ff8c00;
+  
+   
+}
+
+
+
 /* MODULES RIGHT */
-#clock { color: #ff0000; font-weight: bold; margin-right: 10px; }
 #battery, #network, #tray { padding: 0 10px; color: #ff8c00; background-color: #111111; margin: 4px 2px; }
 #battery.critical { background-color: #ff0000; color: #000000; }

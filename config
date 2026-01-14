@@ -4,7 +4,7 @@
     "height": 34,
     "spacing": 4,
     "modules-left": ["custom/arch", "hyprland/workspaces"],
-    "modules-center": ["clock"],
+    "modules-center": ["clock", "idle_inhibitor"],
     "modules-right": ["network", "battery", "tray"],
 
     "custom/arch": {
@@ -40,9 +40,38 @@
         }
     },
 
-    "clock": {
+   "clock": {
         "format": "{:%a %d %b  %I:%M %p}",
-        "tooltip-format": "{:%Y-%m-%d | %H:%M}"
+        "tooltip-format": "<span font='18px'><tt><small>{calendar}</small></tt></span>",
+
+        "calendar": {
+            "mode"          : "year",
+            "mode-mon-col"  : 3,
+            "on-scroll"     : 1,
+            "format": {
+                "months":     "<span color=\"#00ddff\"><b>{}</b></span>",
+                "days":       "<span color=\"#008ca1\"><b>{}</b></span>",
+                "weekdays":   "<span color=\"#ff8c00\"><b>{}</b></span>",
+                "today":      "<span color=\"#ff0000\"><b><u>{}</u></b></span>"
+            }
+        },
+        "actions":  {
+            "on-click-right": "mode",
+            "on-scroll-up": "shift_up",
+            "on-scroll-down": "shift_down"
+        }
+    },
+ 
+
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": {
+            "activated": " ",
+            "deactivated": " "
+        },
+        "tooltip": true,
+        "tooltip-format-activated": "<span font='13px'>Idle Mode: ON(Screen stays awake)</span>",
+        "tooltip-format-deactivated": "<span font='13px'>Idle Mode: OFF (Screen will lock)</span>",
     },
 
     "network": {
