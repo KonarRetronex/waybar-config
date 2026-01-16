@@ -171,8 +171,9 @@ tooltip label {
 
 #custom-notification {
     color: #00ddff; /* Uses your yellow/gold variable */
-    padding: 0 3px;
     margin-right: 20px;
+    padding: 0 3px;
+    
 }
 
 
