@@ -13,14 +13,37 @@
         "pulseaudio#microphone",
         "battery",
         "power-profiles-daemon",
-        "backlight"
+        "backlight",
+        "custom/notification"
        
     ],
+
+    "custom/notification": {
+        "tooltip": false,
+        "format": "{icon}",
+        "format-icons": {
+            "notification": "",
+            "none": "",
+            "dnd-notification": "",
+            "dnd-none": "",
+            "inhibited-notification": "",
+            "inhibited-none": "",
+            "dnd-inhibited-notification": "",
+            "dnd-inhibited-none": ""
+        },
+        "return-type": "json",
+        "exec-if": "which swaync-client",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw", 
+        "escape": true
+    },
+
 
     "custom/arch": {
         "format": "  ",
         "tooltip": false,
-        "on-click": "rofi -show drun"
+        "on-click": "~/.config/hypr/scripts/powermenu.sh"
     },
 
     "hyprland/workspaces": {
@@ -46,7 +69,17 @@
             "class<code|vscode>": " ",
             "class<discord>": " ",
             "class<thunar>": " ",
-            "class<vlc>": " "
+            "class<vlc>": " ",
+            "class<steam>": " ",
+            "title<.*chatgpt.*>": " 󰚩",
+            "title<.*gemini.*>": " 󱚝",
+            "class<com.usebottles.bottles>": " 󱄯",
+            "class<heroic>": " 󰊴",
+            "class<hydra>|title<.*hydra.*>": " 󰊗",
+            "class<whatsapp-for-linux|whatsapp.*>": " ",
+            "class<krita>": " ",
+            "class<google-chrome>": " ",
+            "class<blueman-manager>": " 󰂯"
         }
     },
 

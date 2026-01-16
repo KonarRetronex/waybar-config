@@ -13,7 +13,7 @@
 
 
 window#waybar {
-    background-color: rgba(0, 0, 0, 0.1);
+    background-color: rgba(0, 0, 0, 0.8);
     color: #ff8c00;
     border-bottom: 2px solid rgba(255, 0, 0, 0.4);
 }
@@ -162,3 +162,18 @@ tooltip label {
     margin-right: 10px;  /* Adds 20px of empty space to the right side */
     
 }
+
+    /* When Do Not Disturb is ON */
+#custom-notification.dnd {
+    color: #ff0000; /* Bright Fire Red */
+    text-shadow: 0 0 5px rgba(255, 0, 0, 0.5); /* Subtle glow */
+}
+
+#custom-notification {
+    color: #00ddff; /* Uses your yellow/gold variable */
+    padding: 0 3px;
+    margin-right: 20px;
+}
+
+
+
